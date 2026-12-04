@@ -1,0 +1,23 @@
+[project]
+name = "ai-classifier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Thien Vu Le", email = "thienvule2707@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "gradio>=6.33.0",
+    "openai>=3.62.2",
+    "torch>=2.15.0",
+    "transformers>=5.25.1",
+]
+
+[project.scripts]
+ai-classifier = "ai_classifier:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
